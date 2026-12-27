@@ -25,7 +25,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.use(
   cors({
-    origin: ["http://localhost:5173", "https://natours.nexotechit.com"],
+    origin: ["http://localhost:5173", "https://natours.nexotechit.com","https://natours-delta-blue.vercel.app/"],
     credentials: true,
   }),
 );
